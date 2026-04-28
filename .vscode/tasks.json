@@ -1,0 +1,55 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "cmake-configure",
+      "type": "process",
+      "command": "D:\\msys64\\usr\\bin\\env.exe",
+      "args": [
+        "MSYSTEM=UCRT64",
+        "CHERE_INVOKING=1",
+        "D:/msys64/usr/bin/bash.exe",
+        "-lc",
+        "cd /d/ldd/AI/pokerapp/gtos; cmake -S . -B build -G Ninja"
+      ],
+      "problemMatcher": [],
+      "group": "build"
+    },
+    {
+      "label": "cmake-build",
+      "type": "process",
+      "command": "D:\\msys64\\usr\\bin\\env.exe",
+      "args": [
+        "MSYSTEM=UCRT64",
+        "CHERE_INVOKING=1",
+        "D:/msys64/usr/bin/bash.exe",
+        "-lc",
+        "cd /d/ldd/AI/pokerapp/gtos; cmake --build build"
+      ],
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "dependsOn": [
+        "cmake-configure"
+      ]
+    },
+    {
+      "label": "run-gto",
+      "type": "process",
+      "command": "D:\\msys64\\usr\\bin\\env.exe",
+      "args": [
+        "MSYSTEM=UCRT64",
+        "CHERE_INVOKING=1",
+        "D:/msys64/usr/bin/bash.exe",
+        "-lc",
+        "cd /d/ldd/AI/pokerapp/gtos; ./build/gto_m1.exe"
+      ],
+      "problemMatcher": [],
+      "dependsOn": [
+        "cmake-build"
+      ]
+    }
+  ]
+}

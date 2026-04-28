@@ -1,0 +1,4 @@
+[1/2] D:\msys64\ucrt64\bin\c++.exe  -ID:/ldd/AI/pokerapp/gtos/include -std=c++20 -MD -MT CMakeFiles/gto_m1.dir/src/v2/preflop_v2.cpp.obj -MF CMakeFiles\gto_m1.dir\src\v2\preflop_v2.cpp.obj.d -o CMakeFiles/gto_m1.dir/src/v2/preflop_v2.cpp.obj -c D:/ldd/AI/pokerapp/gtos/src/v2/preflop_v2.cpp
+FAILED: [code=1] CMakeFiles/gto_m1.dir/src/v2/preflop_v2.cpp.obj 
+D:\msys64\ucrt64\bin\c++.exe  -ID:/ldd/AI/pokerapp/gtos/include -std=c++20 -MD -MT CMakeFiles/gto_m1.dir/src/v2/preflop_v2.cpp.obj -MF CMakeFiles\gto_m1.dir\src\v2\preflop_v2.cpp.obj.d -o CMakeFiles/gto_m1.dir/src/v2/preflop_v2.cpp.obj -c D:/ldd/AI/pokerapp/gtos/src/v2/preflop_v2.cpp
+ninja: build stopped: subcommand failed.
